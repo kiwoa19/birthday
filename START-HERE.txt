@@ -1,0 +1,19 @@
+شروع سریع (حتماً بخوان)
+=======================
+1) فایل زیپ را Extract کن تا یک پوشه به نام birthday ساخته شود. (از داخل زیپ مستقیم اجرا نکن.)
+2) ساختار پوشه باید دقیقاً این باشد؛ فایل‌ها را جدا از هم و تخت کپی نکن:
+
+   birthday/
+   ├── index.html
+   ├── css/styles.css
+   ├── js/config.js
+   ├── js/main.js
+   ├── fonts/Shazde-Medium.woff
+   ├── fonts/HastiFaNum-Heavy.woff
+   ├── media/            (ویدیو و MP3 خودت اینجا)
+   ├── README.md  MEDIA_GUIDE.md  DOSSIER.md  START-HERE.txt
+
+3) در VS Code: File > Open Folder > همین پوشه birthday را باز کن (نه یک پوشهٔ بالاتر).
+4) روی index.html راست‌کلیک > Open with Live Server.
+5) اگر صفحه بدون استایل (سفید و ساده) دیدی، یعنی پوشه‌های css / js / fonts کنار index.html نیستند.
+6) برای آپلود در GitHub: کل محتوای پوشه birthday را با همین پوشه‌ها آپلود کن.
